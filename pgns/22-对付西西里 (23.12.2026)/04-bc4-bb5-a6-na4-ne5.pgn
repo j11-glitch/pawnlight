@@ -1,0 +1,6 @@
+[Event "变例4"]
+[Variation "2.Nf3 Nc6 3.Bc4 e6 4.O-O d5 5.Bb5 a6 6.Bxc6+"]
+[Opening "Sicilian Defense"]
+[Result "*"]
+
+1. e4 c5 2. Nf3 Nc6 3. Bc4 e6 4. O-O d5 5. Bb5 a6 6. Bxc6+ bxc6 7. Nc3 d4 8. Na4 Nf6 9. d3 Be7 10. Ne5 *
