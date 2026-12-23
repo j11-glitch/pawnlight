@@ -1,0 +1,6 @@
+[Event "变例1"]
+[Variation "4.Bc4 Bb4+ 5.c3 dxc3 6.bxc3 Ba5 12...Rxh2+!!"]
+[Opening "Scotch Gambit"]
+[Result "0-1"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bb4+ 5. c3 dxc3 6. bxc3 Ba5 7. O-O Bb6 8. Ng5 Ne5 9. Bb3 Qf6 10. Kh1 h6 11. f4 hxg5 12. fxe5 Rxh2+ 13. Kxh2 Qh6+ 14. Kg3 Qh4+ 15. Kf3 d5 16. Qxd5 Bg4# 0-1

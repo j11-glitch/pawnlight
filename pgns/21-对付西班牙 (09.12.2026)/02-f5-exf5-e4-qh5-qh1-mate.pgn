@@ -1,0 +1,6 @@
+[Event "变例2"]
+[Variation "3...f5 4.exf5? e4 5.Bxc6 bxc6 6.Nd4 Qf6 7.Qh5+"]
+[Opening "Ruy Lopez: Schliemann Defense"]
+[Result "0-1"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 f5 4. exf5? e4 5. Bxc6 bxc6 6. Nd4 Qf6 7. Qh5+ g6 8. fxg6 hxg6 9. Qg4 Qxd4 10. Qxg6+ Kd8 11. O-O Bd6 12. g3 Ne7 13. Qg4 Ba6 14. Re1 Rxh2 15. Kxh2 Qxf2+ 16. Kh3 Qxe1 17. Nc3 Qh1# 0-1
